@@ -1,0 +1,2 @@
+Customer: ram, Contact: 8870972523, Room ID: 3, Days: 5, Total: 20000.0
+Customer: varun, Contact: 9893822349, Room ID: 2, Days: 4, Total: 10000.0
